@@ -20,7 +20,7 @@ Packs go out through my store profiles rather than a list here, so this stays cu
 catalogue grows:
 
 - **[itch.io — hank3149.itch.io](https://hank3149.itch.io)** — the full, live catalogue.
-- **Unity Asset Store** — publisher profile in review; a link follows once the first packs are live.
+- **[Unity Asset Store — Hankil Choi](https://assetstore.unity.com/publishers/170614)** — publisher page.
 
 **Books**
 
